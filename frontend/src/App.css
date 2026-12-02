@@ -1,0 +1,236 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #101010;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* HEADER */
+
+.header {
+  background: #1d1d1d;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.header h1 {
+  font-size: 46px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 20px;
+  color: #bdbdbd;
+}
+
+/* MAIN */
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 25px;
+}
+
+/* MOODS */
+
+.mood-section h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.mood-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.mood-button {
+  background: #292929;
+  color: white;
+  border: none;
+  padding: 18px 35px;
+  border-radius: 15px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.mood-button:hover {
+  background: #383838;
+  transform: translateY(-2px);
+}
+
+.mood-button.selected {
+  background: #7c4dff;
+}
+
+/* SONG SECTION */
+
+.songs-section {
+  margin-top: 45px;
+}
+
+.songs-section > h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.welcome-box,
+.loading {
+  background: #202020;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  color: #bbb;
+  font-size: 18px;
+}
+
+/* MOOD TITLE */
+
+.mood-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.mood-title h2 {
+  font-size: 25px;
+}
+
+.mood-title p {
+  color: #999;
+  margin-top: 8px;
+}
+
+.mood-title span {
+  color: #aaa;
+}
+
+/* SONG GRID */
+
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* SONG CARD */
+
+.song-card {
+  background: #222;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 20px;
+  min-height: 150px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  transition: 0.2s;
+}
+
+.song-card:hover {
+  background: #292929;
+  transform: translateY(-3px);
+}
+
+.song-number {
+  font-size: 15px;
+  color: #999;
+  min-width: 20px;
+}
+
+.song-icon {
+  font-size: 27px;
+}
+
+.song-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.song-info h3 {
+  font-size: 16px;
+  margin-bottom: 7px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.song-info p {
+  color: #999;
+  font-size: 13px;
+}
+
+.song-info small {
+  color: #ddd;
+  display: block;
+  margin-top: 5px;
+}
+
+/* SPOTIFY BUTTON */
+
+.spotify-button {
+  color: #1db954;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.spotify-button:hover {
+  text-decoration: underline;
+}
+
+/* ERROR */
+
+.error {
+  background: #351b1b;
+  color: #ff6b81;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+  .songs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 36px;
+  }
+
+  .mood-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .container {
+    padding: 25px 15px;
+  }
+
+  .mood-button {
+    width: 100%;
+  }
+
+}
